@@ -1,0 +1,30 @@
+name: 问题反馈
+description: 报告声境使用中的异常
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: 请先搜索已有问题。截图和日志请脱敏，不要包含密码、Cookie、Token 或私人订阅地址。
+  - type: input
+    id: version
+    attributes:
+      label: 声境版本
+      placeholder: 例如 3.0.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 手机型号与 Android 版本
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤、预期结果与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 脱敏截图或补充说明
