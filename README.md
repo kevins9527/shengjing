@@ -2,7 +2,9 @@
 <p align="center">把音乐、电台、播客、小说与影音，放进同一个 Android 应用。</p>
 <p align="center"><a href="https://github.com/kevins9527/shengjing/releases">版本与下载</a> · <a href="docs/GETTING_STARTED.md">开始使用</a> · <a href="docs/FAQ.md">常见问题</a> · <a href="https://github.com/kevins9527/shengjing/issues/new/choose">提交反馈</a></p>
 
-> 本仓库是声境的公开发布与用户反馈入口，不包含应用工程源码。当前 3.0.0 已收到维护者验收确认，发布材料仍在整理；出现公开 Release 和 APK 附件后才代表可下载，请勿将仓库自动生成的 Source code 压缩包当作安装包。
+> 支持 Android 8.0 及以上。本仓库提供声境的版本说明、使用文档与问题反馈。
+>
+> **下载状态：**3.0.0 正在完成发布前材料核对，APK 暂未公开。安装包以 [Releases](https://github.com/kevins9527/shengjing/releases) 中实际提供的附件为准。
 
 ## 声境能做什么
 
@@ -27,7 +29,6 @@
 - [常见问题](docs/FAQ.md)
 - [版本变化](CHANGELOG.md)
 - [反馈与协作方式](CONTRIBUTING.md)
-- [使用说明与责任声明](#使用说明与责任声明)
 - [隐私提醒](docs/PRIVACY.md)
 - [第三方组件与许可说明](THIRD_PARTY_NOTICES.md)
 
