@@ -1,0 +1,14 @@
+# 仅发布文档，二进制仅作为 Releases 附件
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+*.pfx
+mapping*.txt
+.env*
+local.properties
+.gradle/
+build/
