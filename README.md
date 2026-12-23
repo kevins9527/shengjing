@@ -27,6 +27,7 @@
 - [常见问题](docs/FAQ.md)
 - [版本变化](CHANGELOG.md)
 - [反馈与协作方式](CONTRIBUTING.md)
+- [使用说明与责任声明（九节）](docs/TERMS.md)
 - [隐私提醒](docs/PRIVACY.md)
 - [第三方组件与许可说明](THIRD_PARTY_NOTICES.md)
 
@@ -36,4 +37,3 @@
 
 公开仓库仅保存整理后的用户文档、反馈模板和发布说明。自有应用工程、签名私钥、混淆映射、内部构建和审计记录不在此仓库发布；第三方组件按各自适用许可证处理，仓库不公开自有工程不改变这些义务。
 
-仓库结构参考了 [LX Music](https://github.com/lyswhut/lx-music-desktop) 将下载、文档、更新日志与反馈分开的组织方式；声境是独立的 Android 项目，不是该项目官方版本或桌面移植。本次没有复制其代码、品牌素材或协议文字。
