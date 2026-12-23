@@ -1,5 +1,5 @@
 {
-  "scope": "Third-party license texts for selected Java dependencies; not the license of the whole application",
+  "scope": "Selected third-party license texts, including GPL-derived host/module source materials; not a statement of the license of the whole application",
   "files": [
     {
       "path": "docs/licenses/androidx-annotation-1.9.1-LICENSE.txt",
@@ -40,6 +40,11 @@
       "path": "docs/licenses/media3-1.11.1-LICENSE.txt",
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
       "bytes": 11358
+    },
+    {
+      "path": "docs/licenses/source-module-host-GPL-3.0.txt",
+      "sha256": "0879ac5b70bffb1f50f18a5ad2c06ba302025b978fee39a10094c3064a8d8584",
+      "bytes": 35149
     }
   ]
 }
