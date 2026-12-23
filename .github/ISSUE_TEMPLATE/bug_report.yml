@@ -1,30 +1,58 @@
 name: 问题反馈
 description: 报告声境使用中的异常
-title: "[问题] "
+title: '[问题] '
 body:
-  - type: markdown
-    attributes:
-      value: 请先搜索已有问题。截图和日志请脱敏，不要包含密码、Cookie、Token 或私人订阅地址。
-  - type: input
-    id: version
-    attributes:
-      label: 声境版本
-      placeholder: 例如 3.0.0
-    validations:
+- type: markdown
+  attributes:
+    value: 请先阅读常见问题并搜索已有 Issue。日志、截图和地址先脱敏，不上传任何个人备份、迁移包或登录信息。
+- type: checkboxes
+  id: checked
+  attributes:
+    label: 提交前检查
+    options:
+    - label: 已查看常见问题并搜索已有反馈
       required: true
-  - type: input
-    id: device
-    attributes:
-      label: 手机型号与 Android 版本
-    validations:
+    - label: 已移除私人地址、备份和登录信息
       required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: 复现步骤、预期结果与实际结果
-    validations:
-      required: true
-  - type: textarea
-    id: evidence
-    attributes:
-      label: 脱敏截图或补充说明
+- type: input
+  id: version
+  attributes:
+    label: 声境版本
+    placeholder: 例如 3.0.0
+  validations:
+    required: true
+- type: input
+  id: device
+  attributes:
+    label: 手机型号与 Android 版本
+  validations:
+    required: true
+- type: dropdown
+  id: module
+  attributes:
+    label: 出现问题的功能
+    options:
+    - 音乐／歌词
+    - 电台／播客
+    - 小说／朗读
+    - 影音／直播
+    - 下载／本地文件
+    - 备份／迁移
+    - 主题／桌面组件
+    - 其他
+  validations:
+    required: true
+- type: input
+  id: last-working
+  attributes:
+    label: 最后正常的版本（如记得）
+- type: textarea
+  id: steps
+  attributes:
+    label: 复现步骤、预期结果与实际结果
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: 脱敏截图或补充说明
