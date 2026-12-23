@@ -4,8 +4,7 @@
 <p align="center">
   <a href="https://github.com/kevins9527/shengjing/releases/latest">下载最新版</a> ·
   <a href="docs/GETTING_STARTED.md">使用指南</a> ·
-  <a href="https://github.com/kevins9527/shengjing/issues/new/choose">问题反馈</a> ·
-  <a href="#打赏赞助">打赏赞助</a>
+  <a href="https://github.com/kevins9527/shengjing/issues/new/choose">问题反馈</a>
 </p>
 
 ## 下载与安装
@@ -36,34 +35,6 @@
 公开反馈里请遮住账号、私人地址和连接参数，不要上传密码、Cookie、Token 或备份包。更多说明见[隐私提醒](docs/PRIVACY.md)。
 
 [版本记录](CHANGELOG.md) · [反馈说明](CONTRIBUTING.md) · [第三方组件与许可](THIRD_PARTY_NOTICES.md)
-
-## 打赏赞助
-
-如果声境用着顺手，也愿意支持后续维护，欢迎请我喝杯饮料。赞助完全自愿，量力而行。
-
-<table>
-  <tr>
-    <th align="center" width="50%">微信支付</th>
-    <th align="center" width="50%">支付宝</th>
-  </tr>
-  <tr>
-    <td align="center"><a href="docs/images/sponsor-wechat.png"><img src="docs/images/sponsor-wechat.png" alt="声境微信赞助收款码" width="280"></a></td>
-    <td align="center"><a href="docs/images/sponsor-alipay.jpg"><img src="docs/images/sponsor-alipay.jpg" alt="声境支付宝赞助收款码" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">微信扫一扫</td>
-    <td align="center">支付宝扫一扫</td>
-  </tr>
-</table>
-
-手机上可点开图片，保存后用对应的支付应用识别。
-
-- **付款前请核对收款方。** 请以本仓库首页展示的二维码为准，不要向评论区或陌生私信提供的账号转账；遇到可疑信息，欢迎反馈。
-- **赞助不等于购买。** 不兑换会员、媒体内容或专属服务，也不承诺指定功能、更新日期或第三方来源持续可用。
-- **留言与署名由你决定。** 想留下支持记录，可以在付款备注中写一个昵称；公开致谢前会征求本人同意。请勿在公开页面贴出真实姓名、交易单号或未打码的付款截图。
-- **请量力而行。** 未成年人请先征得监护人同意。误付、重复付款等问题可先提交不含交易隐私的反馈，再与维护者沟通处理。
-
-谢谢每一位使用、反馈问题和支持声境的朋友。
 
 ## 关于这个仓库
 
@@ -137,7 +108,7 @@
 
 8.1 本仓库仅代表声境项目自身的发布与维护，不代表任何内容平台、设备厂商或第三方组件作者提供背书、授权或合作。
 
-8.2 打赏赞助由用户自愿选择，具体安排见本页“打赏赞助”。赞助不作为内容购买、会员权益或功能交付的凭证，也不改变第三方材料的权利归属；不把仓库公开、资源来源于互联网或技术交流用途作为取得第三方权利的依据。
+8.2 本页暂不开放打赏赞助入口。请勿向评论区或陌生私信提供的收款账号转账。后续如有调整，以本仓库的公开说明为准。
 
 8.3 自行修改、重新打包或由其他渠道取得的应用不应冒充本仓库发布版本。核验方式以 Release 的版本、文件校验值和签名连续性为准。
 
