@@ -18,6 +18,10 @@
 
 制品身份已确认不等于最终 APK 的版权、NOTICE 和许可证文本交付已全部完成。Rhino 的源码提供及 MPL 告知需要单独处理，不能把所有 Java 依赖统一标为 Apache-2.0。
 
+## 已整理的许可证正文
+
+[Java 依赖许可证原文与源码入口](docs/licenses/README.md)收录八份保持原文的许可证文件、来源说明和哈希索引，并提供 Rhino 1.8.1 官方同版源码归档入口。此目录仅用于这些第三方组件，不代表声境整个应用开源，也不表示全部版权/NOTICE 已齐备。
+
 ## Media3 聚合制品
 
 本地 `media3-full-1.11.1.jar` 不是一个已经确认的单一 Maven artifact。其 ZIP 项的名称、CRC32 和未压缩长度与 Google Maven 1.11.1 的多个 Media3 AAR 内 `classes.jar` 对应；这属于归档元数据证据，不是原始历史下载记录，也不等同于每项内容的 SHA-256 校验。仍需补齐聚合来源记录、对应版权与 NOTICE 材料。
