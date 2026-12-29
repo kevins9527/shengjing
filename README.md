@@ -2,12 +2,12 @@
 <p align="center"><strong>音乐、电台、播客，还有正在读的书。</strong></p>
 <p align="center">把日常听读与影音入口放在一起，按自己的习惯收藏、接着听。</p>
 <p align="center">
-  <a href="https://github.com/kevins9527/shengjing/releases/tag/v4.4.0"><img alt="最新版本 4.4.0" src="https://img.shields.io/badge/版本-4.4.0-7763D6?style=flat-square"></a>
+  <a href="https://github.com/kevins9527/shengjing/releases/tag/v4.5.0"><img alt="最新版本 4.5.0" src="https://img.shields.io/badge/版本-4.5.0-7763D6?style=flat-square"></a>
   <img alt="Android 8.0及以上" src="https://img.shields.io/badge/Android-8.0%2B-3D9970?style=flat-square">
-  <img alt="安装包 6.23 MiB" src="https://img.shields.io/badge/APK-6.23_MiB-526CA5?style=flat-square">
+  <img alt="安装包 6.24 MiB" src="https://img.shields.io/badge/APK-6.24_MiB-526CA5?style=flat-square">
 </p>
 <p align="center">
-  <a href="https://github.com/kevins9527/shengjing/releases/download/v4.4.0/shengjing-4.4.0.apk">下载 Android 版</a> ·
+  <a href="https://github.com/kevins9527/shengjing/releases/download/v4.5.0/shengjing-4.5.0.apk">下载 Android 版</a> ·
   <a href="docs/GETTING_STARTED.md">开始使用</a> ·
   <a href="https://github.com/kevins9527/shengjing/issues/new/choose">反馈问题</a> ·
   <a href="#打赏赞助">打赏支持</a>
@@ -15,9 +15,9 @@
 
 ## 下载与更新
 
-**当前正式版：4.4.0 / 440** · Android 8.0 及以上 · 6.23 MiB
+**当前正式版：4.5.0 / 450** · Android 8.0 及以上 · 6.24 MiB
 
-**[GitHub 直接下载 APK](https://github.com/kevins9527/shengjing/releases/download/v4.4.0/shengjing-4.4.0.apk)** · [下载中心](https://apiks.cn/s/3d2a31dbbc863987a7e9a1c61ef9e79b/) · [本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.4.0) · [历史版本](https://github.com/kevins9527/shengjing/releases)
+**[GitHub 直接下载 APK](https://github.com/kevins9527/shengjing/releases/download/v4.5.0/shengjing-4.5.0.apk)** · [下载中心](https://apiks.cn/s/3d2a31dbbc863987a7e9a1c61ef9e79b/) · [本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.5.0) · [历史版本](https://github.com/kevins9527/shengjing/releases)
 
 夸克备用：[打开网盘](https://pan.quark.cn/s/ef3705840845)，提取码 **VS3H**。网盘内容尚未核对，下载后请确认版本，并与本版 `SHA256SUMS` 对照。
 
@@ -25,15 +25,15 @@
 
 > 请选择版本附件中的 `.apk`。GitHub 自动生成的 **Source code** 只是文档仓库快照，既不是安装包，也不是应用完整源码。
 
-## 4.4.0，待播更清楚
+## 4.5.0，少滑几下，下载更省心
 
-听过的歌自动从待播中收起，当前歌曲始终置顶。想换一首就直接点，原来的待播还在；想接一整张歌单，新名单排在前面，旧待播接在后面。
+长列表增加回顶／到底悬浮按钮，更新下载进度可以在状态栏查看。新版下载并校验完成后，点通知或更新页里的安装按钮，再交给系统确认。
 
-- **四种播放方式**：顺序播放、单曲循环、列表循环、随机播放。上一首可以找回刚听过的歌。
-- **整理更省事**：加入待播自动去重，上下箭头直接换位；清空待播保留当前歌曲，清掉的歌不再循环回来。
-- **首屏留给内容**：发现页搜索词支持展开，精选榜单更紧凑；关于页只保留最近六版更新。
+- **找内容更顺手**：搜索、歌手、专辑、排行榜、历史和下载等长列表支持快速跳转。
+- **更新体验整理**：说明支持标题与链接排版，修复部分设备安装更新时的“无读取授权”问题。
+- **后台下载看得见**：新增下载保活与汇总通知，可暂停、继续；发现页搜索词按可用空间展开。
 
-同时包含近期的标签适配、视频随机预览、影音控件整理与应用内更新功能。详细变化、权限调整及真机待验项见[完整版本说明](https://github.com/kevins9527/shengjing/releases/tag/v4.4.0)。
+安装授权、锁屏续跑和通知动作仍待真机确认；完整变化与已知问题见[本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.5.0)。上一版待播队列与四种播放模式继续保留。
 
 ## 用声境做什么
 
