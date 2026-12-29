@@ -1,46 +1,94 @@
-<h1 align="center">声境</h1>
-<p align="center">听歌、听电台、追播客、读小说，也看看影音。</p>
-<p align="center">一个 Android 应用，放下日常想听、想看的内容。</p>
+<h1 align="center">声境 · SHENGJING</h1>
+<p align="center"><strong>音乐、电台、播客，还有正在读的书。</strong></p>
+<p align="center">把日常听读与影音入口放在一起，按自己的习惯收藏、接着听。</p>
 <p align="center">
-  <a href="https://github.com/kevins9527/shengjing/releases/latest">下载最新版</a> ·
-  <a href="docs/GETTING_STARTED.md">使用指南</a> ·
-  <a href="https://github.com/kevins9527/shengjing/issues/new/choose">问题反馈</a>
+  <a href="https://github.com/kevins9527/shengjing/releases/tag/v4.4.0"><img alt="最新版本 4.4.0" src="https://img.shields.io/badge/版本-4.4.0-7763D6?style=flat-square"></a>
+  <img alt="Android 8.0及以上" src="https://img.shields.io/badge/Android-8.0%2B-3D9970?style=flat-square">
+  <img alt="安装包 6.23 MiB" src="https://img.shields.io/badge/APK-6.23_MiB-526CA5?style=flat-square">
+</p>
+<p align="center">
+  <a href="https://github.com/kevins9527/shengjing/releases/download/v4.4.0/shengjing-4.4.0.apk">下载 Android 版</a> ·
+  <a href="docs/GETTING_STARTED.md">开始使用</a> ·
+  <a href="https://github.com/kevins9527/shengjing/issues/new/choose">反馈问题</a> ·
+  <a href="#打赏赞助">打赏支持</a>
 </p>
 
-## 下载与安装
+## 下载与更新
 
-**声境 3.0.0 已发布**，支持 Android 8.0 及以上。
+**当前正式版：4.4.0 / 440** · Android 8.0 及以上 · 6.23 MiB
 
-[下载 3.0.0 安装包](https://github.com/kevins9527/shengjing/releases/download/v3.0.0/shengjing-3.0.0.apk) · [查看更新说明](https://github.com/kevins9527/shengjing/releases/tag/v3.0.0) · [全部版本](https://github.com/kevins9527/shengjing/releases)
+**[GitHub 直接下载 APK](https://github.com/kevins9527/shengjing/releases/download/v4.4.0/shengjing-4.4.0.apk)** · [下载中心](https://apiks.cn/s/3d2a31dbbc863987a7e9a1c61ef9e79b/) · [本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.4.0) · [历史版本](https://github.com/kevins9527/shengjing/releases)
 
-在版本页下载 `.apk` 文件即可安装；GitHub 自动生成的 **Source code** 压缩包不是安装包，也不是应用完整源码。包名为 `cn.shengjing.music`。
+夸克备用：[打开网盘](https://pan.quark.cn/s/ef3705840845)，提取码 **VS3H**。网盘内容尚未核对，下载后请确认版本，并与本版 `SHA256SUMS` 对照。
 
-已经装过声境的朋友，直接覆盖安装，别先卸载或清除数据，这样可以保留原有登录和连接设置。更新前建议导出一份备份；需要校验文件时，可对照版本附件中的 `SHA256SUMS`。
+已经安装声境，直接覆盖更新即可。**不要先卸载或清除数据**；更新前建议备份歌单、收藏、历史、源和设置。安装包沿用相同包名与证书，实际数据保留情况仍请以设备为准。
+
+> 请选择版本附件中的 `.apk`。GitHub 自动生成的 **Source code** 只是文档仓库快照，既不是安装包，也不是应用完整源码。
+
+## 4.4.0，待播更清楚
+
+听过的歌自动从待播中收起，当前歌曲始终置顶。想换一首就直接点，原来的待播还在；想接一整张歌单，新名单排在前面，旧待播接在后面。
+
+- **四种播放方式**：顺序播放、单曲循环、列表循环、随机播放。上一首可以找回刚听过的歌。
+- **整理更省事**：加入待播自动去重，上下箭头直接换位；清空待播保留当前歌曲，清掉的歌不再循环回来。
+- **首屏留给内容**：发现页搜索词支持展开，精选榜单更紧凑；关于页只保留最近六版更新。
+
+同时包含近期的标签适配、视频随机预览、影音控件整理与应用内更新功能。详细变化、权限调整及真机待验项见[完整版本说明](https://github.com/kevins9527/shengjing/releases/tag/v4.4.0)。
 
 ## 用声境做什么
 
-- **听音乐**：找歌、播放、看歌词，把喜欢的歌放进收藏和播放队列。
-- **听电台和播客**：听直播电台，也听按期更新的节目。
-- **读小说、看影音**：阅读或朗读小说，播放影音和直播内容。
-- **按自己的习惯用**：切换主题、使用桌面播放组件，或备份、迁移个人数据。
+| 想做的事 | 声境里的入口 |
+| --- | --- |
+| 听音乐 | 搜索、歌单、歌词、收藏、待播队列与本地音乐 |
+| 听节目 | 电台、播客、听书与播放进度 |
+| 读和看 | 小说、漫画、影音、直播与支持场景的局域网投屏 |
+| 按习惯调整 | 主题、律动、桌面播放组件、内容源与订阅管理 |
+| 留住自己的记录 | 历史、年度报告、下载管理、备份与迁移 |
 
-内容来自各模块接入的来源，外部链接变化时，可能会出现失效或播放失败。**当前版本没有投屏功能。**
+不同模块的能力与内容来源各不相同。第三方音源需自行导入，外部目录与链接也可能失效；投屏取决于设备、网络与媒体格式，抖音直播仍在开发中。源地址和随包脚本不具备保密性，部分媒体及局域网场景使用 HTTP。
 
-3.0.0 主要调整了影音全屏进度拖动、连续快进快退，以及部分取消选集或加载失败后的目录点击问题。具体变化见[本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v3.0.0)。
+## 开始使用与反馈
 
-## 使用与反馈
+初次使用可跟随应用内引导，也可以查看[安装、更新与备份指南](docs/GETTING_STARTED.md)。偏好设置中的“版本更新”可检查新版；下载校验后仍需按系统提示确认安装。[常见问题](docs/FAQ.md)整理了更新、播放与投屏相关说明。
 
-第一次使用可以先看[使用指南](docs/GETTING_STARTED.md)，安装、播放或备份遇到问题时再翻翻[常见问题](docs/FAQ.md)。如果还是没解决，欢迎[提交反馈](https://github.com/kevins9527/shengjing/issues/new/choose)，写上应用版本、手机型号、系统版本和复现步骤，附一张截图通常更容易定位。
-
-公开反馈里请遮住账号、私人地址和连接参数，不要上传密码、Cookie、Token 或备份包。更多说明见[隐私提醒](docs/PRIVACY.md)。
+遇到问题，欢迎[提交反馈](https://github.com/kevins9527/shengjing/issues/new/choose)：写清版本、手机型号、Android 版本、复现步骤和实际现象。公开截图请遮住账号与私人连接信息，别上传密码、Cookie、Token 或备份包。详见[隐私提醒](docs/PRIVACY.md)。
 
 [版本记录](CHANGELOG.md) · [反馈说明](CONTRIBUTING.md) · [第三方组件与许可](THIRD_PARTY_NOTICES.md)
 
+## 打赏赞助
+
+如果声境用着顺手，也愿意支持后续维护，欢迎请我喝杯饮料。赞助完全自愿，量力而行。
+
+<table>
+  <tr>
+    <th align="center" width="50%">微信支付</th>
+    <th align="center" width="50%">支付宝</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/images/sponsor-wechat.png"><img src="docs/images/sponsor-wechat.png" alt="声境微信赞助收款码" width="280"></a></td>
+    <td align="center"><a href="docs/images/sponsor-alipay.jpg"><img src="docs/images/sponsor-alipay.jpg" alt="声境支付宝赞助收款码" width="280"></a></td>
+  </tr>
+  <tr>
+    <td align="center">微信扫一扫</td>
+    <td align="center">支付宝扫一扫</td>
+  </tr>
+</table>
+
+手机上可点开图片，保存后用对应的支付应用识别。
+
+- **付款前请核对收款方。** 请以本仓库首页展示的二维码为准，不要向评论区或陌生私信提供的账号转账；遇到可疑信息，欢迎反馈。
+- **赞助不等于购买。** 不兑换会员、媒体内容或专属服务，也不承诺指定功能、更新日期或第三方来源持续可用。
+- **留言与署名由你决定。** 想留下支持记录，可以在付款备注中写一个昵称；公开致谢前会征求本人同意。请勿在公开页面贴出真实姓名、交易单号或未打码的付款截图。
+- **请量力而行。** 未成年人请先征得监护人同意。误付、重复付款等问题可先提交不含交易隐私的反馈，再与维护者沟通处理。
+
+谢谢每一位使用、反馈问题和支持声境的朋友。
+
+
 ## 关于这个仓库
 
-这里放安装包、使用说明和问题反馈，声境自有应用工程暂未公开。插件和来源来自互联网及开源项目，相关署名和许可证入口见[第三方组件说明](THIRD_PARTY_NOTICES.md)。
+这里提供声境 Android 安装包、更新说明、使用文档和问题反馈，自有应用工程暂未公开。插件和来源来自互联网及开源项目，署名与许可证入口见[第三方组件说明](THIRD_PARTY_NOTICES.md)。
 
-本版附有第三方文本告知包，包含已整理的许可证和随包说明；它不是完整对应源码包，相关对应源码范围和材料仍在整理。仓库公开不改变第三方原有许可证，也不代表全部应用代码已经开源。
+每版第三方文本告知附件包含已整理的许可证与随包说明，不是完整对应源码包，相关源码范围和材料仍有缺项。仓库公开不改变第三方原有许可证，也不代表全部应用代码已开源。
 
 ---
 
@@ -108,7 +156,7 @@
 
 8.1 本仓库仅代表声境项目自身的发布与维护，不代表任何内容平台、设备厂商或第三方组件作者提供背书、授权或合作。
 
-8.2 本页暂不开放打赏赞助入口。请勿向评论区或陌生私信提供的收款账号转账。后续如有调整，以本仓库的公开说明为准。
+8.2 本项目开放自愿打赏赞助，仅以仓库首页展示的微信、支付宝二维码为准。赞助不兑换会员、媒体内容或专属服务，不构成对功能、更新日期或第三方来源持续可用的承诺。请勿向评论区或陌生私信提供的收款账号转账。
 
 8.3 自行修改、重新打包或由其他渠道取得的应用不应冒充本仓库发布版本。核验方式以 Release 的版本、文件校验值和签名连续性为准。
 
