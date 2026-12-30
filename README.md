@@ -2,22 +2,21 @@
 <p align="center"><strong>音乐、电台、播客，还有正在读的书。</strong></p>
 <p align="center">把日常听读与影音入口放在一起，按自己的习惯收藏、接着听。</p>
 <p align="center">
-  <a href="https://github.com/kevins9527/shengjing/releases/tag/v4.6.0"><img alt="最新版本 4.6.0" src="https://img.shields.io/badge/版本-4.6.0-7763D6?style=flat-square"></a>
+  <a href="https://github.com/kevins9527/shengjing/releases/tag/v4.8.0"><img alt="最新版本 4.8.0" src="https://img.shields.io/badge/版本-4.8.0-7763D6?style=flat-square"></a>
   <img alt="Android 8.0及以上" src="https://img.shields.io/badge/Android-8.0%2B-3D9970?style=flat-square">
   <img alt="安装包 6.24 MiB" src="https://img.shields.io/badge/APK-6.24_MiB-526CA5?style=flat-square">
 </p>
 <p align="center">
-  <a href="https://github.com/kevins9527/shengjing/releases/download/v4.6.0/shengjing-4.6.0.apk">下载 Android 版</a> ·
+  <a href="https://github.com/kevins9527/shengjing/releases/download/v4.8.0/shengjing-4.8.0.apk">下载 Android 版</a> ·
   <a href="docs/GETTING_STARTED.md">开始使用</a> ·
-  <a href="https://github.com/kevins9527/shengjing/issues/new/choose">反馈问题</a> ·
-  <a href="#打赏赞助">打赏支持</a>
+  <a href="https://github.com/kevins9527/shengjing/issues/new/choose">反馈问题</a>
 </p>
 
 ## 下载与更新
 
-**当前正式版：4.6.0 / 460** · Android 8.0 及以上 · 6.24 MiB
+**当前正式版：4.8.0 / 480** · Android 8.0 及以上 · 6.24 MiB
 
-**[GitHub 直接下载 APK](https://github.com/kevins9527/shengjing/releases/download/v4.6.0/shengjing-4.6.0.apk)** · [下载中心](https://apiks.cn/s/3d2a31dbbc863987a7e9a1c61ef9e79b/) · [本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.6.0) · [历史版本](https://github.com/kevins9527/shengjing/releases)
+**[GitHub 直接下载 APK](https://github.com/kevins9527/shengjing/releases/download/v4.8.0/shengjing-4.8.0.apk)** · [下载中心](https://apiks.cn/s/3d2a31dbbc863987a7e9a1c61ef9e79b/) · [本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.8.0) · [历史版本](https://github.com/kevins9527/shengjing/releases)
 
 夸克备用：[打开网盘](https://pan.quark.cn/s/ef3705840845)，提取码 **VS3H**。网盘内容尚未核对，下载后请确认版本，并与本版 `SHA256SUMS` 对照。
 
@@ -25,15 +24,15 @@
 
 > 请选择版本附件中的 `.apk`。GitHub 自动生成的 **Source code** 只是文档仓库快照，既不是安装包，也不是应用完整源码。
 
-## 4.6.0，减少无谓绘制，让按钮跟上播放
+## 4.8.0，主题更耐看，长列表更轻巧
 
-本版集中整理全站与播放页的绘制开销：触点高光按需局部刷新，静态背景停止周期重绘，圆碟与频谱调整刷新方式，原有视觉效果继续保留。
+新增「曜黑翡翠」深色主题，并整理多套主题的白线、描边和播放按钮外圈。升级保留已有主题与律动选择。
 
-- **少做重复工作**：缓存共享材质与图标绘制数据，进度、时钟和播客文字同值不刷新。
-- **按钮状态更准确**：补齐影音接力换源、起播、切集等状态同步，修复已经播放却还显示播放图标的问题。
-- **连接时也能随时暂停**：音乐、播客和电台统一连接／缓冲阶段的按钮口径。
+- **长列表窗口化**：搜索、歌单、本地、历史和下载等列表按当前位置构建视图，保留分页、跳转和多选。
+- **源健康看得更清楚**：展示健康分、最近成功／失败、失败分类与隔离时间，支持手动复检。
+- **下载信息更完整**：补充配额与失败建议，长时下载服务超时后暂停并提示继续。
 
-实际流畅度及按钮各状态仍需真机确认，不把模拟数据当作设备实测。完整变化与已知问题见[本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.6.0)。待播队列、后台下载与更新通知等既有功能继续保留。
+主题观感、长列表滚动、源复检和跨6小时下载恢复仍需真机确认，不把逻辑模拟当作帧率实测。[查看完整更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.8.0)。Windows 版此次没有更新。
 
 ## 用声境做什么
 
@@ -54,35 +53,6 @@
 遇到问题，欢迎[提交反馈](https://github.com/kevins9527/shengjing/issues/new/choose)：写清版本、手机型号、Android 版本、复现步骤和实际现象。公开截图请遮住账号与私人连接信息，别上传密码、Cookie、Token 或备份包。详见[隐私提醒](docs/PRIVACY.md)。
 
 [版本记录](CHANGELOG.md) · [反馈说明](CONTRIBUTING.md) · [第三方组件与许可](THIRD_PARTY_NOTICES.md)
-
-## 打赏赞助
-
-如果声境用着顺手，也愿意支持后续维护，欢迎请我喝杯饮料。赞助完全自愿，量力而行。
-
-<table>
-  <tr>
-    <th align="center" width="50%">微信支付</th>
-    <th align="center" width="50%">支付宝</th>
-  </tr>
-  <tr>
-    <td align="center"><a href="docs/images/sponsor-wechat.png"><img src="docs/images/sponsor-wechat.png" alt="声境微信赞助收款码" width="280"></a></td>
-    <td align="center"><a href="docs/images/sponsor-alipay.jpg"><img src="docs/images/sponsor-alipay.jpg" alt="声境支付宝赞助收款码" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">微信扫一扫</td>
-    <td align="center">支付宝扫一扫</td>
-  </tr>
-</table>
-
-手机上可点开图片，保存后用对应的支付应用识别。
-
-- **付款前请核对收款方。** 请以本仓库首页展示的二维码为准，不要向评论区或陌生私信提供的账号转账；遇到可疑信息，欢迎反馈。
-- **赞助不等于购买。** 不兑换会员、媒体内容或专属服务，也不承诺指定功能、更新日期或第三方来源持续可用。
-- **留言与署名由你决定。** 想留下支持记录，可以在付款备注中写一个昵称；公开致谢前会征求本人同意。请勿在公开页面贴出真实姓名、交易单号或未打码的付款截图。
-- **请量力而行。** 未成年人请先征得监护人同意。误付、重复付款等问题可先提交不含交易隐私的反馈，再与维护者沟通处理。
-
-谢谢每一位使用、反馈问题和支持声境的朋友。
-
 
 ## 关于这个仓库
 
@@ -156,7 +126,7 @@
 
 8.1 本仓库仅代表声境项目自身的发布与维护，不代表任何内容平台、设备厂商或第三方组件作者提供背书、授权或合作。
 
-8.2 本项目开放自愿打赏赞助，仅以仓库首页展示的微信、支付宝二维码为准。赞助不兑换会员、媒体内容或专属服务，不构成对功能、更新日期或第三方来源持续可用的承诺。请勿向评论区或陌生私信提供的收款账号转账。
+8.2 本页暂不开放打赏赞助入口。请勿向评论区或陌生私信提供的收款账号转账。后续如有调整，以本仓库的公开说明为准。
 
 8.3 自行修改、重新打包或由其他渠道取得的应用不应冒充本仓库发布版本。核验方式以 Release 的版本、文件校验值和签名连续性为准。
 
