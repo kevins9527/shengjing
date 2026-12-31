@@ -2,21 +2,21 @@
 <p align="center"><strong>音乐、电台、播客，还有正在读的书。</strong></p>
 <p align="center">把日常听读与影音入口放在一起，按自己的习惯收藏、接着听。</p>
 <p align="center">
-  <a href="https://github.com/kevins9527/shengjing/releases/tag/v4.8.0"><img alt="最新版本 4.8.0" src="https://img.shields.io/badge/版本-4.8.0-7763D6?style=flat-square"></a>
+  <a href="https://github.com/kevins9527/shengjing/releases/tag/v5.0.0"><img alt="最新版本 5.0.0" src="https://img.shields.io/badge/版本-5.0.0-7763D6?style=flat-square"></a>
   <img alt="Android 8.0及以上" src="https://img.shields.io/badge/Android-8.0%2B-3D9970?style=flat-square">
-  <img alt="安装包 6.24 MiB" src="https://img.shields.io/badge/APK-6.24_MiB-526CA5?style=flat-square">
+  <img alt="安装包 6.28 MiB" src="https://img.shields.io/badge/APK-6.28_MiB-526CA5?style=flat-square">
 </p>
 <p align="center">
-  <a href="https://github.com/kevins9527/shengjing/releases/download/v4.8.0/shengjing-4.8.0.apk">下载 Android 版</a> ·
+  <a href="https://github.com/kevins9527/shengjing/releases/download/v5.0.0/shengjing-5.0.0.apk">下载 Android 版</a> ·
   <a href="docs/GETTING_STARTED.md">开始使用</a> ·
   <a href="https://github.com/kevins9527/shengjing/issues/new/choose">反馈问题</a>
 </p>
 
 ## 下载与更新
 
-**当前正式版：4.8.0 / 480** · Android 8.0 及以上 · 6.24 MiB
+**当前正式版：5.0.0 / 500** · Android 8.0 及以上 · 6.28 MiB
 
-**[GitHub 直接下载 APK](https://github.com/kevins9527/shengjing/releases/download/v4.8.0/shengjing-4.8.0.apk)** · [下载中心](https://apiks.cn/s/3d2a31dbbc863987a7e9a1c61ef9e79b/) · [本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.8.0) · [历史版本](https://github.com/kevins9527/shengjing/releases)
+**[GitHub 直接下载 APK](https://github.com/kevins9527/shengjing/releases/download/v5.0.0/shengjing-5.0.0.apk)** · [下载中心](https://apiks.cn/s/3d2a31dbbc863987a7e9a1c61ef9e79b/) · [本版更新说明](https://github.com/kevins9527/shengjing/releases/tag/v5.0.0) · [历史版本](https://github.com/kevins9527/shengjing/releases)
 
 夸克备用：[打开网盘](https://pan.quark.cn/s/ef3705840845)，提取码 **VS3H**。网盘内容尚未核对，下载后请确认版本，并与本版 `SHA256SUMS` 对照。
 
@@ -24,15 +24,17 @@
 
 > 请选择版本附件中的 `.apk`。GitHub 自动生成的 **Source code** 只是文档仓库快照，既不是安装包，也不是应用完整源码。
 
-## 4.8.0，主题更耐看，长列表更轻巧
+## 5.0.0，大歌单少等待，切页更轻快
 
-新增「曜黑翡翠」深色主题，并整理多套主题的白线、描边和播放按钮外圈。升级保留已有主题与律动选择。
+重点处理大歌单入队卡顿、搜索长列表跳转和返回首页的响应，同时包含 4.9.0 的电视界面与键盘焦点改进。
 
-- **长列表窗口化**：搜索、歌单、本地、历史和下载等列表按当前位置构建视图，保留分页、跳转和多选。
-- **源健康看得更清楚**：展示健康分、最近成功／失败、失败分类与隔离时间，支持手动复检。
-- **下载信息更完整**：补充配额与失败建议，长时下载服务超时后暂停并提示继续。
+- **大歌单批量处理**：队列去重与对账减少重复遍历；超过 80 首时后台处理，可查看进度并取消。
+- **搜索跳转补齐**：回顶／到底按钮随续载补装，修正源按钮和本地筛选行横滑时的边缘裁切。
+- **首页歌单摘要缓存**：冷缓存先占位、后台补齐，减少切回首页时的重复解析。
+- **待播与保存更克制**：弹窗分批显示，批量收藏与入队合并写入，播放记录串行保存。
+- **电视与遥控形态**：保留双启动入口、焦点记忆、界面模式和清晰度策略等改进。
 
-主题观感、长列表滚动、源复检和跨6小时下载恢复仍需真机确认，不把逻辑模拟当作帧率实测。[查看完整更新说明](https://github.com/kevins9527/shengjing/releases/tag/v4.8.0)。Windows 版此次没有更新。
+大歌单实操、取消竞态、切页手感与电视遥控仍需真机确认，不把桌面逻辑测试当设备帧率实测。[查看完整更新说明](https://github.com/kevins9527/shengjing/releases/tag/v5.0.0)。Windows 版此次没有更新。
 
 ## 用声境做什么
 
